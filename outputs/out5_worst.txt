@@ -1,0 +1,23 @@
+Ingrese el tamaño total de memoria (mínimo 100): Ingrese algoritmo (first / best / worst): Ingrese comandos (A <proceso> <tam>, L <proceso>, M):
+Proceso P asignado con 1 unidades (worst)
+Proceso P asignado con 2 unidades (worst)
+Proceso P asignado con 3 unidades (worst)
+Proceso P liberado.
+Proceso P asignado con 4 unidades (worst)
+Proceso P asignado con 5 unidades (worst)
+Proceso P liberado.
+Proceso P asignado con 6 unidades (worst)
+Proceso P asignado con 7 unidades (worst)
+Proceso P liberado.
+Proceso P asignado con 8 unidades (worst)
+
+=== Mapa de memoria ===
+[PPPPPPPP][____________________________________________________________________________________________]
+=======================
+# salida
+[PP:8][Libre:92]
+
+--- Reporte de fragmentación ---
+Fragmentación interna: 0 unidades
+Fragmentación externa: 92 unidades
+-------------------------------

@@ -1,0 +1,14 @@
+100
+best
+A P1 25
+A P2 15
+A P3 20
+L P1
+A P4 10
+A P5 12
+L P2
+A P6 18
+A P7 22
+L P3
+A P8 5
+M

@@ -1,0 +1,18 @@
+Ingrese el tamaño total de memoria (mínimo 100): Ingrese algoritmo (first / best / worst): Ingrese comandos (A <proceso> <tam>, L <proceso>, M):
+Proceso 1 asignado con 20 unidades (worst)
+Proceso 2 asignado con 30 unidades (worst)
+Proceso 3 asignado con 10 unidades (worst)
+Proceso 2 liberado.
+Proceso 4 asignado con 15 unidades (worst)
+Proceso 5 asignado con 25 unidades (worst)
+
+=== Mapa de memoria ===
+[11111111111111111111][5555555555555555555555555][_____][3333333333][444444444444444][_________________________]
+=======================
+# salida
+[P1:20][P5:25][Libre:5][P3:10][P4:15][Libre:25]
+
+--- Reporte de fragmentación ---
+Fragmentación interna: 18 unidades
+Fragmentación externa: 30 unidades
+-------------------------------
